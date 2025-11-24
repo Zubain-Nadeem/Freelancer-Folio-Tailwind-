@@ -1,654 +1,487 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Web Services</title>
-    <link href="https://fonts.cdnfonts.com/css/gilroy-bold" rel="stylesheet" />
-    <link rel="stylesheet" href="./output.css" />
 
-    <style>
-      * {
-        font-family: "Gilroy-Medium", sans-serif;
-      }
-    </style>
-  </head>
-  <body class="bg-white">
-    <section class="w-full min-h-screen flex flex-col items-center">
-      <section class="w-[90%] pt-8">
-        <!-- header -->
-        <header
-          class="w-full h-auto flex flex-col md:flex-row md:justify-between gap-4 md:gap-0"
-        >
-          <div
-            class="w-full md:w-[55%] flex flex-col md:flex-row items-center justify-between gap-4 md:gap-0"
-          >
-            <h1 class="text-[22px] md:text-[26px] font-semibold text-[#25A4AD]">
-              Payme
-            </h1>
-            <nav>
-              <ul
-                class="flex flex-wrap gap-4 md:gap-10 justify-center md:justify-start"
-              >
-                <li
-                  class="text-[16px] md:text-[18px] text-[#313131] hover:text-[#25a4ad] cursor-pointer transition-all"
-                >
-                  Home
-                </li>
-                <li
-                  class="text-[16px] md:text-[18px] text-[#313131] hover:text-[#25a4ad] cursor-pointer transition-all"
-                >
-                  About Us
-                </li>
-                <li
-                  class="text-[16px] md:text-[18px] text-[#313131] hover:text-[#25a4ad] cursor-pointer transition-all"
-                >
-                  Testimonials
-                </li>
-                <li
-                  class="text-[16px] md:text-[18px] text-[#313131] hover:text-[#25a4ad] cursor-pointer transition-all"
-                >
-                  Contact
-                </li>
-              </ul>
-            </nav>
-          </div>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Web Services</title>
+  <link href="https://fonts.cdnfonts.com/css/gilroy-bold" rel="stylesheet" />
+  <link rel="stylesheet" href="./output.css" />
 
-          <div
-            class="w-full md:w-[39%] flex items-center justify-center md:justify-end gap-4"
-          >
-            <button class="text-[16px] md:text-[18px] text-[#313131]">
-              Sign in
-            </button>
-            <button
-              class="bg-white text-[#25a4ad] border border-[#25a4ad] hover:bg-[#25a4ad] hover:text-white transition-all text-[16px] md:text-[18px] px-6 py-2 rounded-lg"
-            >
-              Sign up
-            </button>
-          </div>
-        </header>
-        <!-- header -->
+  <style>
+    * {
+      font-family: "Gilroy-Medium", sans-serif;
+    }
+  </style>
+</head>
 
-        <!-- hero -->
-        <section
-          class="flex flex-col md:flex-row w-full min-h-[400px] mt-6 items-center"
-        >
-          <div
-            class="w-full md:w-[60%] flex flex-col justify-center text-center md:text-left"
-          >
-            <h1
-              class="text-[48px] sm:text-[70px] md:text-[90px] lg:text-[100px] font-medium text-[#313131] leading-tight"
-            >
-              Providing <br />Best <br /><span class="font-bold text-[#25A4AD]"
-                >WEB Services</span
-              >
-            </h1>
-            <p
-              class="text-[18px] sm:text-[16px] py-5 font-normal text-[#313131] w-full md:w-[70%] mx-auto md:mx-0"
-            >
-              Letter of on become he tended active enable to. Vicinity relation
-              sensible sociable surprise screened no up as.
-            </p>
-
-            <div
-              class="flex flex-col sm:flex-row justify-center md:justify-start gap-4 mt-4"
-            >
-              <button
-                class="bg-[#25a4ad] text-white border border-[#25a4ad] hover:bg-white hover:text-[#25a4ad] transition-all text-[18px] px-10 py-3 rounded-md"
-              >
-                Get Started
-              </button>
-              <button
-                class="bg-white text-[#25a4ad] border border-[#25a4ad] hover:bg-[#25a4ad] hover:text-white transition-all text-[18px] px-10 py-3 rounded-md"
-              >
-                Explore
-              </button>
-            </div>
-          </div>
-
-          <div
-            class="w-full md:w-[40%] flex justify-center items-end mt-10 md:mt-0"
-          >
-            <img
-              class="w-[70%] object-cover"
-              src="./asset/images/hero-image.png"
-              alt="hero-image"
-            />
-          </div>
-        </section>
-        <!-- hero -->
-      </section>
-
-      <!-- logos -->
-      <section
-        class="w-full min-h-[170px] bg-[#F8F8F8] flex flex-col items-center justify-center mt-10"
-      >
-        <section
-          class="w-[90%] flex flex-wrap justify-center md:justify-between items-center gap-6 py-6"
-        >
-          <img
-            class="h-8 sm:h-10 md:h-auto"
-            src="./asset/images/logo-1.png"
-            alt="Logo"
-          />
-          <img
-            class="h-8 sm:h-10 md:h-auto"
-            src="./asset/images/logo-2.png"
-            alt="Logo"
-          />
-          <img
-            class="h-8 sm:h-10 md:h-auto"
-            src="./asset/images/logo-3.png"
-            alt="Logo"
-          />
-          <img
-            class="h-8 sm:h-10 md:h-auto"
-            src="./asset/images/logo-4.png"
-            alt="Logo"
-          />
-          <img
-            class="h-8 sm:h-10 md:h-auto"
-            src="./asset/images/logo-5.png"
-            alt="Logo"
-          />
-        </section>
-      </section>
-      <!-- logos -->
-    </section>
-
-    <!-- main Section Started  -->
-    <main class="w-full min-h-screen flex flex-col items-center py-10">
-      <!-- Services Section -->
-      <section class="w-[90%] py-10 mx-auto">
-        <div class="flex flex-col items-center px-4 text-center">
-          <h1
-            class="text-[40px] sm:text-[50px] md:text-[65px] font-normal leading-tight"
-          >
-            Best <span class="text-[#25A4AD] font-semibold">Services</span>
+<body class="bg-white">
+  <section class="w-full min-h-screen flex flex-col items-center">
+    <section class="w-[90%] pt-8">
+      <!-- header -->
+      <header class="w-full h-auto flex flex-col md:flex-row md:justify-between gap-4 md:gap-0">
+        <div class="w-full md:w-[55%] flex flex-col md:flex-row items-center justify-between gap-4 md:gap-0">
+          <h1 class="text-[22px] md:text-[26px] font-semibold text-[#25A4AD]">
+            Payme
           </h1>
-          <p
-            class="w-full sm:w-[80%] md:w-[70%] mt-4 text-[16px] md:text-[18px]"
-          >
+          <nav>
+            <ul class="flex flex-wrap gap-4 md:gap-10 justify-center md:justify-start">
+              <li class="text-[16px] md:text-[18px] text-[#313131] hover:text-[#25a4ad] cursor-pointer transition-all">
+                Home
+              </li>
+              <li class="text-[16px] md:text-[18px] text-[#313131] hover:text-[#25a4ad] cursor-pointer transition-all">
+                About Us
+              </li>
+              <li class="text-[16px] md:text-[18px] text-[#313131] hover:text-[#25a4ad] cursor-pointer transition-all">
+                Testimonials
+              </li>
+              <li class="text-[16px] md:text-[18px] text-[#313131] hover:text-[#25a4ad] cursor-pointer transition-all">
+                Contact
+              </li>
+            </ul>
+          </nav>
+        </div>
+
+        <div class="w-full md:w-[39%] flex items-center justify-center md:justify-end gap-4">
+          <button class="text-[16px] md:text-[18px] text-[#313131]">
+            Sign in
+          </button>
+          <button
+            class="bg-white text-[#25a4ad] border border-[#25a4ad] hover:bg-[#25a4ad] hover:text-white transition-all text-[16px] md:text-[18px] px-6 py-2 rounded-lg">
+            Sign up
+          </button>
+        </div>
+      </header>
+      <!-- header -->
+
+      <!-- hero -->
+      <section class="flex flex-col md:flex-row w-full min-h-[400px] mt-6 items-center">
+        <div class="w-full md:w-[60%] flex flex-col justify-center text-center md:text-left">
+          <h1
+            class="text-[48px] sm:text-[70px] md:text-[90px] lg:text-[100px] font-medium text-[#313131] leading-tight">
+            Providing <br />Best <br /><span class="font-bold text-[#25A4AD]">WEB Services</span>
+          </h1>
+          <p class="text-[18px] sm:text-[16px] py-5 font-normal text-[#313131] w-full md:w-[70%] mx-auto md:mx-0">
             Letter of on become he tended active enable to. Vicinity relation
             sensible sociable surprise screened no up as.
           </p>
+
+          <div class="flex flex-col sm:flex-row justify-center md:justify-start gap-4 mt-4">
+            <button
+              class="bg-[#25a4ad] text-white border border-[#25a4ad] hover:bg-white hover:text-[#25a4ad] transition-all text-[18px] px-10 py-3 rounded-md">
+              Get Started
+            </button>
+            <button
+              class="bg-white text-[#25a4ad] border border-[#25a4ad] hover:bg-[#25a4ad] hover:text-white transition-all text-[18px] px-10 py-3 rounded-md">
+              Explore
+            </button>
+          </div>
         </div>
 
-        <!-- Cards Row 1 -->
+        <div class="w-full md:w-[40%] flex justify-center items-end mt-10 md:mt-0">
+          <img class="w-[70%] object-cover" src="./asset/images/hero-image.png" alt="hero-image" />
+        </div>
+      </section>
+      <!-- hero -->
+    </section>
+
+    <!-- logos -->
+    <section class="w-full min-h-[170px] bg-[#F8F8F8] flex flex-col items-center justify-center mt-10">
+      <section class="w-[90%] flex flex-wrap justify-center md:justify-between items-center gap-6 py-6">
+        <img class="h-8 sm:h-10 md:h-auto" src="./asset/images/logo-1.png" alt="Logo" />
+        <img class="h-8 sm:h-10 md:h-auto" src="./asset/images/logo-2.png" alt="Logo" />
+        <img class="h-8 sm:h-10 md:h-auto" src="./asset/images/logo-3.png" alt="Logo" />
+        <img class="h-8 sm:h-10 md:h-auto" src="./asset/images/logo-4.png" alt="Logo" />
+        <img class="h-8 sm:h-10 md:h-auto" src="./asset/images/logo-5.png" alt="Logo" />
+      </section>
+    </section>
+    <!-- logos -->
+  </section>
+
+  <!-- main Section Started  -->
+  <main class="w-full min-h-screen flex flex-col items-center py-10">
+    <!-- Services Section -->
+    <section class="w-[90%] py-10 mx-auto">
+      <div class="flex flex-col items-center px-4 text-center">
+        <h1 class="text-[40px] sm:text-[50px] md:text-[65px] font-normal leading-tight">
+          Best <span class="text-[#25A4AD] font-semibold">Services</span>
+        </h1>
+        <p class="w-full sm:w-[80%] md:w-[70%] mt-4 text-[16px] md:text-[18px]">
+          Letter of on become he tended active enable to. Vicinity relation
+          sensible sociable surprise screened no up as.
+        </p>
+      </div>
+
+      <!-- Cards Row 1 -->
+      <div class="flex flex-col md:flex-row w-full md:w-[80%] mx-auto mt-8 items-center gap-6 px-4">
         <div
-          class="flex flex-col md:flex-row w-full md:w-[80%] mx-auto mt-8 items-center gap-6 px-4"
-        >
-          <div
-            class="w-full md:w-[50%] h-[300px] sm:h-[400px] md:h-[470px] bg-cover bg-center flex flex-col gap-4 sm:gap-6 items-center justify-center"
-            style="background-image: url('./asset/images/service-img-1.png')"
-          >
-            <h3 class="text-2xl sm:text-3xl font-semibold text-white">
-              Web Development
-            </h3>
-            <img
-              class="h-5 sm:h-6"
-              src="./asset/images/star-group.png"
-              alt="star-group"
-            />
-          </div>
-
-          <div
-            class="w-full md:w-[50%] h-[300px] sm:h-[400px] md:h-[470px] bg-cover bg-center flex flex-col gap-4 sm:gap-6 items-center justify-center"
-            style="background-image: url('./asset/images/service-img-2.png')"
-          >
-            <h3 class="text-2xl sm:text-3xl font-semibold text-white">
-              Web Development
-            </h3>
-            <img
-              class="h-5 sm:h-6"
-              src="./asset/images/star-group.png"
-              alt="star-group"
-            />
-          </div>
+          class="w-full md:w-[50%] h-[300px] sm:h-[400px] md:h-[470px] bg-cover bg-center flex flex-col gap-4 sm:gap-6 items-center justify-center"
+          style="background-image: url('./asset/images/service-img-1.png')">
+          <h3 class="text-2xl sm:text-3xl font-semibold text-white">
+            Web Development
+          </h3>
+          <img class="h-5 sm:h-6" src="./asset/images/star-group.png" alt="star-group" />
         </div>
 
-        <!-- Cards Row 2 -->
         <div
-          class="flex flex-col md:flex-row w-full md:w-[80%] mx-auto mt-8 items-center gap-6 px-4"
-        >
-          <div
-            class="w-full md:w-[50%] h-[300px] sm:h-[400px] md:h-[470px] bg-cover bg-center flex flex-col gap-4 sm:gap-6 items-center justify-center"
-            style="background-image: url('./asset/images/service-img-3.png')"
-          >
-            <h3 class="text-2xl sm:text-3xl font-semibold text-white">
-              Database Management
-            </h3>
-            <img
-              class="h-5 sm:h-6"
-              src="./asset/images/star-group.png"
-              alt="star-group"
-            />
-          </div>
+          class="w-full md:w-[50%] h-[300px] sm:h-[400px] md:h-[470px] bg-cover bg-center flex flex-col gap-4 sm:gap-6 items-center justify-center"
+          style="background-image: url('./asset/images/service-img-2.png')">
+          <h3 class="text-2xl sm:text-3xl font-semibold text-white">
+            Web Development
+          </h3>
+          <img class="h-5 sm:h-6" src="./asset/images/star-group.png" alt="star-group" />
+        </div>
+      </div>
 
-          <div
-            class="w-full md:w-[50%] h-[300px] sm:h-[400px] md:h-[470px] bg-cover bg-center flex flex-col gap-4 sm:gap-6 items-center justify-center"
-            style="background-image: url('./asset/images/service-img-4.png')"
-          >
-            <h3 class="text-2xl sm:text-3xl font-semibold text-white">SEO</h3>
-            <img
-              class="h-5 sm:h-6"
-              src="./asset/images/star-group.png"
-              alt="star-group"
-            />
-          </div>
+      <!-- Cards Row 2 -->
+      <div class="flex flex-col md:flex-row w-full md:w-[80%] mx-auto mt-8 items-center gap-6 px-4">
+        <div
+          class="w-full md:w-[50%] h-[300px] sm:h-[400px] md:h-[470px] bg-cover bg-center flex flex-col gap-4 sm:gap-6 items-center justify-center"
+          style="background-image: url('./asset/images/service-img-3.png')">
+          <h3 class="text-2xl sm:text-3xl font-semibold text-white">
+            Database Management
+          </h3>
+          <img class="h-5 sm:h-6" src="./asset/images/star-group.png" alt="star-group" />
         </div>
 
-        <!-- Button -->
-        <div class="flex justify-center py-10">
-          <button
-            class="bg-white text-[#25a4ad] border border-[#25a4ad] hover:bg-[#25a4ad] hover:text-white transition-all text-[16px] sm:text-[18px] px-8 sm:px-10 py-3 rounded-md"
-          >
-            Explore All
+        <div
+          class="w-full md:w-[50%] h-[300px] sm:h-[400px] md:h-[470px] bg-cover bg-center flex flex-col gap-4 sm:gap-6 items-center justify-center"
+          style="background-image: url('./asset/images/service-img-4.png')">
+          <h3 class="text-2xl sm:text-3xl font-semibold text-white">SEO</h3>
+          <img class="h-5 sm:h-6" src="./asset/images/star-group.png" alt="star-group" />
+        </div>
+      </div>
+
+      <!-- Button -->
+      <div class="flex justify-center py-10">
+        <button
+          class="bg-white text-[#25a4ad] border border-[#25a4ad] hover:bg-[#25a4ad] hover:text-white transition-all text-[16px] sm:text-[18px] px-8 sm:px-10 py-3 rounded-md">
+          Explore All
+        </button>
+      </div>
+    </section>
+    <!-- Service section -->
+
+    <!-- Our Features Section -->
+    <section class="bg-[#f8f8f8] flex flex-col items-center w-full py-10">
+      <section class="w-[90%] flex flex-col items-center px-4 text-center">
+        <h1 class="text-[40px] sm:text-[50px] md:text-[65px] font-normal leading-tight">
+          Our <span class="text-[#25A4AD] font-semibold">Features</span>
+        </h1>
+        <p class="w-full sm:w-[80%] md:w-[70%] mt-4 text-[15px] md:text-[18px]">
+          Letter of on become he tended active enable to. Vicinity relation
+          sensible sociable surprise screened no up as.
+        </p>
+      </section>
+
+      <!-- Cards -->
+      <section class="w-[90%] flex flex-col md:flex-row justify-between py-5 gap-6 px-4">
+        <div
+          class="w-full md:w-[30%] min-h-[300px] bg-white py-6 px-6 rounded-sm flex flex-col gap-6 items-center shadow-[0_1.85px_3.15px_0_#313131]">
+          <h3 class="text-[#25A4AD] text-[30px] sm:text-[22px] font-normal">
+            Work Load
+          </h3>
+          <p class="text-[16px] sm:text-[18px] text-[#313131] text-center">
+            Outward clothes promise at gravity do excited. Sufficient
+            particular impossible by reasonable oh expression is.
+          </p>
+          <button class="text-[#25A4AD] underline hover:text-[#313131]">
+            Learn More
+          </button>
+        </div>
+        <div
+          class="w-full md:w-[30%] min-h-[300px] bg-white py-6 px-6 rounded-sm flex flex-col gap-6 items-center shadow-[0_1.85px_3.15px_0_#313131]">
+          <h3 class="text-[#25A4AD] text-[30px] sm:text-[22px] font-normal">
+            Work Load
+          </h3>
+          <p class="text-[16px] sm:text-[18px] text-[#313131] text-center">
+            Outward clothes promise at gravity do excited. Sufficient
+            particular impossible by reasonable oh expression is.
+          </p>
+          <button class="text-[#25A4AD] underline hover:text-[#313131]">
+            Learn More
+          </button>
+        </div>
+
+        <div
+          class="w-full md:w-[30%] min-h-[300px] bg-white py-6 px-6 rounded-sm flex flex-col gap-6 items-center shadow-[0_1.85px_3.15px_0_#313131]">
+          <h3 class="text-[#25A4AD] text-[20px] sm:text-[22px] font-normal">
+            Work Load
+          </h3>
+          <p class="text-[16px] sm:text-[18px] text-[#313131] text-center">
+            Outward clothes promise at gravity do excited. Sufficient
+            particular impossible by reasonable oh expression is.
+          </p>
+          <button class="text-[#25A4AD] underline hover:text-[#313131]">
+            Learn More
           </button>
         </div>
       </section>
-      <!-- Service section -->
+    </section>
+    <!-- Our Features End -->
 
-      <!-- Our Features Section -->
-      <section class="bg-[#f8f8f8] flex flex-col items-center w-full py-10">
-        <section class="w-[90%] flex flex-col items-center px-4 text-center">
-          <h1
-            class="text-[40px] sm:text-[50px] md:text-[65px] font-normal leading-tight"
-          >
-            Our <span class="text-[#25A4AD] font-semibold">Features</span>
-          </h1>
-          <p
-            class="w-full sm:w-[80%] md:w-[70%] mt-4 text-[15px] md:text-[18px]"
-          >
-            Letter of on become he tended active enable to. Vicinity relation
-            sensible sociable surprise screened no up as.
-          </p>
-        </section>
-
-        <!-- Cards -->
-        <section
-          class="w-[90%] flex flex-col md:flex-row justify-between py-5 gap-6 px-4"
-        >
-          <div
-            class="w-full md:w-[30%] min-h-[300px] bg-white py-6 px-6 rounded-sm flex flex-col gap-6 items-center shadow-[0_1.85px_3.15px_0_#313131]"
-          >
-            <h3 class="text-[#25A4AD] text-[30px] sm:text-[22px] font-normal">
-              Work Load
-            </h3>
-            <p class="text-[16px] sm:text-[18px] text-[#313131] text-center">
-              Outward clothes promise at gravity do excited. Sufficient
-              particular impossible by reasonable oh expression is.
-            </p>
-            <button class="text-[#25A4AD] underline hover:text-[#313131]">
-              Learn More
-            </button>
-          </div>
-          <div
-            class="w-full md:w-[30%] min-h-[300px] bg-white py-6 px-6 rounded-sm flex flex-col gap-6 items-center shadow-[0_1.85px_3.15px_0_#313131]"
-          >
-            <h3 class="text-[#25A4AD] text-[30px] sm:text-[22px] font-normal">
-              Work Load
-            </h3>
-            <p class="text-[16px] sm:text-[18px] text-[#313131] text-center">
-              Outward clothes promise at gravity do excited. Sufficient
-              particular impossible by reasonable oh expression is.
-            </p>
-            <button class="text-[#25A4AD] underline hover:text-[#313131]">
-              Learn More
-            </button>
-          </div>
-
-          <div
-            class="w-full md:w-[30%] min-h-[300px] bg-white py-6 px-6 rounded-sm flex flex-col gap-6 items-center shadow-[0_1.85px_3.15px_0_#313131]"
-          >
-            <h3 class="text-[#25A4AD] text-[20px] sm:text-[22px] font-normal">
-              Work Load
-            </h3>
-            <p class="text-[16px] sm:text-[18px] text-[#313131] text-center">
-              Outward clothes promise at gravity do excited. Sufficient
-              particular impossible by reasonable oh expression is.
-            </p>
-            <button class="text-[#25A4AD] underline hover:text-[#313131]">
-              Learn More
-            </button>
-          </div>
-        </section>
-      </section>
-      <!-- Our Features End -->
-
-      <!-- What Clients Say -->
-      <section class="flex flex-col items-center w-full py-10 px-4">
-        <section
-          class="w-full md:w-[90%] py-5 flex flex-col items-center text-center"
-        >
-          <h1
-            class="text-[40px] sm:text-[50px] md:text-[65px] font-normal leading-tight"
-          >
-            What <span class="text-[#25A4AD] font-semibold">Clients</span> Say
-          </h1>
-          <p
-            class="w-full sm:w-[80%] md:w-[70%] mt-3 text-[15px] md:text-[18px]"
-          >
-            Letter of on become he tended active enable to. Vicinity relation
-            sensible sociable surprise screened no up as.
-          </p>
-        </section>
-      </section>
-
-      <section
-        class="w-full md:w-[90%] min-h-[400px] flex flex-col md:flex-row items-center justify-center md:justify-evenly py-10 gap-10 px-4"
-      >
-        <div class="flex justify-center">
-          <img
-            class="w-[250px] sm:w-[300px] md:w-auto"
-            src="./asset/images/client-image.png"
-            alt="Client image"
-          />
-        </div>
-
-        <div
-          class="bg-[#F8F8F8] min-h-[350px] sm:min-h-[420px] md:min-h-[472px] w-full md:w-[50%] rounded-br-[140px] sm:rounded-br-[180px] md:rounded-br-[236px] flex justify-center items-center p-6"
-        >
-          <div class="w-full flex flex-col gap-4">
-            <h3 class="text-[#313131] text-[20px] sm:text-[29px] font-normal">
-              Best Developers
-            </h3>
-
-            <p
-              class="text-[#313131] font-normal text-sm sm:text-[15px] md:text-[18px] leading-relaxed"
-            >
-              Outward clothes promise at gravity do excited. Sufficient
-              particular impossible by reasonable oh expression is. Yet
-              preference connection unpleasant yet melancholy but end
-              appearance. And excellence partiality estimating terminated day
-              everything.
-            </p>
-
-            <img
-              src="./asset/images/star-group.png"
-              alt="star-group"
-              class="w-20"
-            />
-
-            <div>
-              <h3
-                class="text-[#313131] font-semibold text-[16px] sm:text-[18px]"
-              >
-                Robert Johnson
-              </h3>
-              <p class="text-[#313131] text-sm sm:text-[16px]">
-                Director at Behance
-              </p>
-            </div>
-          </div>
-        </div>
-      </section>
-      <!-- What Clients Say End -->
-      <!-- Pricing Section -->
-      <section class="flex flex-col items-center w-full py-5">
-        <section class="w-[90%] py-10">
-          <div class="flex flex-col items-center">
-            <h1
-              class="text-center text-[45px] sm:text-[55px] md:text-[65px] font-normal"
-            >
-              Our <span class="text-[#25A4AD] font-semibold">Pricing Plan</span>
-            </h1>
-          </div>
-        </section>
-
-        <!-- cards -->
-        <section class="w-[90%] flex flex-wrap justify-center gap-5 py-5">
-          <!-- Starter Card -->
-          <div
-            class="w-full sm:w-[45%] lg:w-[30%] min-h-[300px] bg-white border border-[#D8D8D8] py-5 px-6 rounded-sm flex flex-col justify-evenly items-center"
-          >
-            <h3
-              class="text-[#313131] text-[25px] sm:text-[28px] md:text-[30px] font-normal"
-            >
-              For Starter
-            </h3>
-            <h2
-              class="text-[45px] sm:text-[50px] md:text-[60px] font-semibold pb-2"
-            >
-              $59
-            </h2>
-            <ul
-              class="text-[14px] md:text-[18px] sm:text-[16px] text-[#313131] font-normal list-disc flex flex-col gap-2"
-            >
-              <li>Feedback Categorization</li>
-              <li>Feedback Categorization</li>
-              <li>Features prioritization</li>
-              <li>Feedback loop notifications</li>
-              <li>Essential dev tools integrations</li>
-            </ul>
-            <button
-              class="bg-white w-full text-[#25a4ad] border border-[#25a4ad] hover:bg-[#25a4ad] hover:text-white transition-all duration-300 ease-in-out text-[16px] sm:text-[18px] px-10 py-3 rounded-md mt-6"
-            >
-              Request Demo
-            </button>
-          </div>
-
-          <!-- Teams Card -->
-          <div
-            class="w-full sm:w-[45%] lg:w-[30%] min-h-[300px] bg-white border border-[#D8D8D8] py-5 px-6 rounded-sm flex flex-col justify-evenly items-center shadow-[0_1.85px_3.15px_0_#313131]"
-          >
-            <h3
-              class="text-[#25a4ad] text-[25px] sm:text-[28px] md:text-[30px] font-normal"
-            >
-              For Teams
-            </h3>
-            <h2
-              class="text-[45px] sm:text-[50px] md:text-[60px] text-[#25a4ad] font-semibold pb-2"
-            >
-              $99
-            </h2>
-            <ul
-              class="text-[14px] md:text-[18px] sm:text-[16px] text-[#25a4ad] font-normal list-disc flex flex-col gap-2"
-            >
-              <li>Feedback Categorization</li>
-              <li>Feedback Categorization</li>
-              <li>Features prioritization</li>
-              <li>Feedback loop notifications</li>
-              <li>Essential dev tools integrations</li>
-            </ul>
-            <button
-              class="bg-[#25a4ad] w-full text-white border border-[#25a4ad] hover:bg-white hover:text-[#25a4ad] transition-all duration-300 ease-in-out text-[16px] sm:text-[18px] px-10 py-3 rounded-md mt-6"
-            >
-              Request Demo
-            </button>
-          </div>
-
-          <!-- Company Card -->
-          <div
-            class="w-full sm:w-[45%] lg:w-[30%] min-h-[300px] bg-white border border-[#D8D8D8] py-5 px-6 rounded-sm flex flex-col justify-evenly items-center"
-          >
-            <h3
-              class="text-[#313131] text-[25px] sm:text-[28px] md:text-[30px] font-normal"
-            >
-              For Company
-            </h3>
-            <h2
-              class="text-[45px] sm:text-[50px] md:text-[60px] font-semibold pb-2"
-            >
-              Custom
-            </h2>
-            <ul
-              class="text-[14px] md:text-[18px] sm:text-[16px] text-[#313131] font-normal list-disc flex flex-col gap-2"
-            >
-              <li>Feedback Categorization</li>
-              <li>Feedback loop notifications</li>
-              <li>Essential dev tools integrations</li>
-            </ul>
-            <button
-              class="bg-white w-full text-[#25a4ad] border border-[#25a4ad] hover:bg-[#25a4ad] hover:text-white transition-all duration-300 ease-in-out text-[16px] sm:text-[18px] px-10 py-3 rounded-md mt-6"
-            >
-              Contact us
-            </button>
-          </div>
-        </section>
-      </section>
-      <!-- Pricing Section -->
-
-      <!-- FAQ Section -->
-      <section class="flex flex-col items-center w-full py-5 bg-[#f8f8f8]">
-        <section class="w-[90%] py-10">
-          <div class="flex flex-col items-center">
-            <h1
-              class="text-[#25A4AD] text-[45px] sm:text-[55px] md:text-[65px] font-semibold"
-            >
-              FAQs
-            </h1>
-          </div>
-        </section>
-
-        <!-- Questions -->
-        <section
-          class="w-full sm:w-[80%] md:w-[60%] flex flex-col items-center gap-4 sm:gap-6"
-        >
-          <details class="w-full bg-white p-4 sm:p-5 rounded-xl">
-            <summary
-              class="text-[18px] sm:text-[20px] font-normal cursor-pointer"
-            >
-              she met humoured sir breeding her. Six curiosity day assurance bed
-              necessary.
-            </summary>
-            <p class="pt-2 sm:pt-3 text-[14px] sm:text-[16px] font-normal">
-              Relation so in confined smallest children unpacked delicate. Why
-              sir end believe uncivil respect. Always get adieus nature day
-              course for common. My little garret repair to desire he esteem.
-            </p>
-          </details>
-
-          <details class="w-full bg-white p-4 sm:p-5 rounded-xl">
-            <summary
-              class="text-[18px] sm:text-[20px] font-normal cursor-pointer"
-            >
-              And excellence partiality estimating terminated day everything?
-            </summary>
-            <p class="pt-2 sm:pt-3 text-[14px] sm:text-[16px] font-normal">
-              Relation so in confined smallest children unpacked delicate. Why
-              sir end believe uncivil respect. Always get adieus nature day
-              course for common. My little garret repair to desire he esteem.
-            </p>
-          </details>
-
-          <details class="w-full bg-white p-4 sm:p-5 rounded-xl">
-            <summary
-              class="text-[18px] sm:text-[20px] font-normal cursor-pointer"
-            >
-              Latter person am secure of estate genius at?
-            </summary>
-            <p class="pt-2 sm:pt-3 text-[14px] sm:text-[16px] font-normal">
-              Relation so in confined smallest children unpacked delicate. Why
-              sir end believe uncivil respect. Always get adieus nature day
-              course for common. My little garret repair to desire he esteem.
-            </p>
-          </details>
-
-          <details class="w-full bg-white p-4 sm:p-5 rounded-xl">
-            <summary
-              class="text-[18px] sm:text-[20px] font-normal cursor-pointer"
-            >
-              Whatever landlord yourself at by pleasure of children be?
-            </summary>
-            <p class="pt-2 sm:pt-3 text-[14px] sm:text-[16px] font-normal">
-              Relation so in confined smallest children unpacked delicate. Why
-              sir end believe uncivil respect. Always get adieus nature day
-              course for common. My little garret repair to desire he esteem.
-            </p>
-          </details>
-        </section>
-      </section>
-      <!-- FAQ Section -->
-    </main>
-    <!-- main Section end  -->
-
-    <!-- Footer -->
-    <footer class="bg-[#313131] w-full flex flex-col items-center py-10">
-      <!-- Top CTA -->
-      <section
-        class="w-[90%] sm:w-[70%] lg:w-[60%] py-10 flex flex-col items-center text-center"
-      >
-        <h1
-          class="text-white text-[35px] sm:text-[50px] md:text-[65px] font-normal leading-tight"
-        >
-          People who are ready took these courses!
+    <!-- What Clients Say -->
+    <section class="flex flex-col items-center w-full py-10 px-4">
+      <section class="w-full md:w-[90%] py-5 flex flex-col items-center text-center">
+        <h1 class="text-[40px] sm:text-[50px] md:text-[65px] font-normal leading-tight">
+          What <span class="text-[#25A4AD] font-semibold">Clients</span> Say
         </h1>
-        <button
-          class="mt-6 text-[#25a4ad] border border-white hover:bg-[#25a4ad] hover:text-white transition-all duration-300 ease-in-out text-[16px] sm:text-[18px] px-10 py-3 rounded-md"
-        >
-          Schedule demo
-        </button>
-      </section>
-
-      <!-- Footer Links -->
-      <section class="w-[90%] flex flex-wrap justify-between gap-8 py-10">
-        <div class="w-full sm:w-[45%] md:w-[22%]">
-          <div class="flex flex-col gap-3">
-            <h2 class="text-2xl sm:text-3xl text-white font-semibold">Payme</h2>
-            <p class="text-[12px] md:text-[18px] text-white sm:w-[70%]">
-              Crechterwoord K12 182 DK Alknjkcb, All Rights Reserved
-            </p>
-          </div>
-        </div>
-        <div class="w-full sm:w-[45%] md:w-[22%]">
-          <div class="flex flex-col gap-3">
-            <h2 class="text-xl text-white font-semibold">Links</h2>
-            <p class="text-[12px] md:text-[18px] text-white">Overons</p>
-            <p class="text-[12px] md:text-[18px] text-white">Social Media</p>
-            <p class="text-[12px] md:text-[18px] text-white">Counters</p>
-            <p class="text-[12px] md:text-[18px] text-white">Contact</p>
-          </div>
-        </div>
-        <div class="w-full sm:w-[45%] md:w-[22%]">
-          <div class="flex flex-col gap-3">
-            <h2 class="text-xl text-white font-semibold">Company</h2>
-            <p
-              class="text-[12px] md:text-[18px] text-white"
-            >
-              Terms & Conditions
-            </p>
-            <p
-              class="text-[12px] md:text-[18px] text-white"
-            >
-              Privacy Policy
-            </p>
-            <p
-              class="text-[12px] md:text-[18px] text-white"
-            >
-              Contact
-            </p>
-          </div>
-        </div>
-        <div class="w-full sm:w-[45%] md:w-[22%]">
-          <div class="flex flex-col gap-3">
-            <h2 class="text-xl text-white font-semibold">Get in touch</h2>
-            <p class="text-[12px] text-white">
-              Crechterwoord K12 182 DK Alknjkcb
-            </p>
-            <p
-              class="text-[12px] md:text-[18px] text-white"
-            >
-              085-132567
-            </p>
-            <p
-              class="text-[12px] md:text-[18px] text-white"
-            >
-              info@payme.net
-            </p>
-          </div>
-        </div>
-      </section>
-
-      <!-- Bottom Copyright -->
-      <section class="py-5">
-        <p
-          class="text-white text-[12px] md:text-[18px] text-center"
-        >
-          © 2023 Payme. All rights reserved.
+        <p class="w-full sm:w-[80%] md:w-[70%] mt-3 text-[15px] md:text-[18px]">
+          Letter of on become he tended active enable to. Vicinity relation
+          sensible sociable surprise screened no up as.
         </p>
       </section>
-    </footer>
-    <!-- Footer -->
-  </body>
+    </section>
+
+    <section
+      class="w-full md:w-[90%] min-h-[400px] flex flex-col md:flex-row items-center justify-center md:justify-evenly py-10 gap-10 px-4">
+      <div class="flex justify-center">
+        <img class="w-[250px] sm:w-[300px] md:w-auto" src="./asset/images/client-image.png" alt="Client image" />
+      </div>
+
+      <div
+        class="bg-[#F8F8F8] min-h-[350px] sm:min-h-[420px] md:min-h-[472px] w-full md:w-[50%] rounded-br-[140px] sm:rounded-br-[180px] md:rounded-br-[236px] flex justify-center items-center p-6">
+        <div class="w-full flex flex-col gap-4">
+          <h3 class="text-[#313131] text-[20px] sm:text-[29px] font-normal">
+            Best Developers
+          </h3>
+
+          <p class="text-[#313131] font-normal text-sm sm:text-[15px] md:text-[18px] leading-relaxed">
+            Outward clothes promise at gravity do excited. Sufficient
+            particular impossible by reasonable oh expression is. Yet
+            preference connection unpleasant yet melancholy but end
+            appearance. And excellence partiality estimating terminated day
+            everything.
+          </p>
+
+          <img src="./asset/images/star-group.png" alt="star-group" class="w-20" />
+
+          <div>
+            <h3 class="text-[#313131] font-semibold text-[16px] sm:text-[18px]">
+              Robert Johnson
+            </h3>
+            <p class="text-[#313131] text-sm sm:text-[16px]">
+              Director at Behance
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- What Clients Say End -->
+    <!-- Pricing Section -->
+    <section class="flex flex-col items-center w-full py-5">
+      <section class="w-[90%] py-10">
+        <div class="flex flex-col items-center">
+          <h1 class="text-center text-[45px] sm:text-[55px] md:text-[65px] font-normal">
+            Our <span class="text-[#25A4AD] font-semibold">Pricing Plan</span>
+          </h1>
+        </div>
+      </section>
+
+      <!-- cards -->
+      <section class="w-[90%] flex flex-wrap justify-center gap-5 py-5">
+        <!-- Starter Card -->
+        <div
+          class="w-full sm:w-[45%] lg:w-[30%] min-h-[300px] bg-white border border-[#D8D8D8] py-5 px-6 rounded-sm flex flex-col justify-evenly items-center">
+          <h3 class="text-[#313131] text-[25px] sm:text-[28px] md:text-[30px] font-normal">
+            For Starter
+          </h3>
+          <h2 class="text-[45px] sm:text-[50px] md:text-[60px] font-semibold pb-2">
+            $59
+          </h2>
+          <ul
+            class="text-[14px] md:text-[18px] sm:text-[16px] text-[#313131] font-normal list-disc flex flex-col gap-2">
+            <li>Feedback Categorization</li>
+            <li>Feedback Categorization</li>
+            <li>Features prioritization</li>
+            <li>Feedback loop notifications</li>
+            <li>Essential dev tools integrations</li>
+          </ul>
+          <button
+            class="bg-white w-full text-[#25a4ad] border border-[#25a4ad] hover:bg-[#25a4ad] hover:text-white transition-all duration-300 ease-in-out text-[16px] sm:text-[18px] px-10 py-3 rounded-md mt-6">
+            Request Demo
+          </button>
+        </div>
+
+        <!-- Teams Card -->
+        <div
+          class="w-full sm:w-[45%] lg:w-[30%] min-h-[300px] bg-white border border-[#D8D8D8] py-5 px-6 rounded-sm flex flex-col justify-evenly items-center shadow-[0_1.85px_3.15px_0_#313131]">
+          <h3 class="text-[#25a4ad] text-[25px] sm:text-[28px] md:text-[30px] font-normal">
+            For Teams
+          </h3>
+          <h2 class="text-[45px] sm:text-[50px] md:text-[60px] text-[#25a4ad] font-semibold pb-2">
+            $99
+          </h2>
+          <ul
+            class="text-[14px] md:text-[18px] sm:text-[16px] text-[#25a4ad] font-normal list-disc flex flex-col gap-2">
+            <li>Feedback Categorization</li>
+            <li>Feedback Categorization</li>
+            <li>Features prioritization</li>
+            <li>Feedback loop notifications</li>
+            <li>Essential dev tools integrations</li>
+          </ul>
+          <button
+            class="bg-[#25a4ad] w-full text-white border border-[#25a4ad] hover:bg-white hover:text-[#25a4ad] transition-all duration-300 ease-in-out text-[16px] sm:text-[18px] px-10 py-3 rounded-md mt-6">
+            Request Demo
+          </button>
+        </div>
+
+        <!-- Company Card -->
+        <div
+          class="w-full sm:w-[45%] lg:w-[30%] min-h-[300px] bg-white border border-[#D8D8D8] py-5 px-6 rounded-sm flex flex-col justify-evenly items-center">
+          <h3 class="text-[#313131] text-[25px] sm:text-[28px] md:text-[30px] font-normal">
+            For Company
+          </h3>
+          <h2 class="text-[45px] sm:text-[50px] md:text-[60px] font-semibold pb-2">
+            Custom
+          </h2>
+          <ul
+            class="text-[14px] md:text-[18px] sm:text-[16px] text-[#313131] font-normal list-disc flex flex-col gap-2">
+            <li>Feedback Categorization</li>
+            <li>Feedback loop notifications</li>
+            <li>Essential dev tools integrations</li>
+          </ul>
+          <button
+            class="bg-white w-full text-[#25a4ad] border border-[#25a4ad] hover:bg-[#25a4ad] hover:text-white transition-all duration-300 ease-in-out text-[16px] sm:text-[18px] px-10 py-3 rounded-md mt-6">
+            Contact us
+          </button>
+        </div>
+      </section>
+    </section>
+    <!-- Pricing Section -->
+
+    <!-- FAQ Section -->
+    <section class="flex flex-col items-center w-full py-5 bg-[#f8f8f8]">
+      <section class="w-[90%] py-10">
+        <div class="flex flex-col items-center">
+          <h1 class="text-[#25A4AD] text-[45px] sm:text-[55px] md:text-[65px] font-semibold">
+            FAQs
+          </h1>
+        </div>
+      </section>
+
+      <!-- Questions -->
+      <section class="w-full sm:w-[80%] md:w-[60%] flex flex-col items-center gap-4 sm:gap-6">
+        <details class="w-full bg-white p-4 sm:p-5 rounded-xl">
+          <summary class="text-[18px] sm:text-[20px] font-normal cursor-pointer">
+            she met humoured sir breeding her. Six curiosity day assurance bed
+            necessary.
+          </summary>
+          <p class="pt-2 sm:pt-3 text-[14px] sm:text-[16px] font-normal">
+            Relation so in confined smallest children unpacked delicate. Why
+            sir end believe uncivil respect. Always get adieus nature day
+            course for common. My little garret repair to desire he esteem.
+          </p>
+        </details>
+
+        <details class="w-full bg-white p-4 sm:p-5 rounded-xl">
+          <summary class="text-[18px] sm:text-[20px] font-normal cursor-pointer">
+            And excellence partiality estimating terminated day everything?
+          </summary>
+          <p class="pt-2 sm:pt-3 text-[14px] sm:text-[16px] font-normal">
+            Relation so in confined smallest children unpacked delicate. Why
+            sir end believe uncivil respect. Always get adieus nature day
+            course for common. My little garret repair to desire he esteem.
+          </p>
+        </details>
+
+        <details class="w-full bg-white p-4 sm:p-5 rounded-xl">
+          <summary class="text-[18px] sm:text-[20px] font-normal cursor-pointer">
+            Latter person am secure of estate genius at?
+          </summary>
+          <p class="pt-2 sm:pt-3 text-[14px] sm:text-[16px] font-normal">
+            Relation so in confined smallest children unpacked delicate. Why
+            sir end believe uncivil respect. Always get adieus nature day
+            course for common. My little garret repair to desire he esteem.
+          </p>
+        </details>
+
+        <details class="w-full bg-white p-4 sm:p-5 rounded-xl">
+          <summary class="text-[18px] sm:text-[20px] font-normal cursor-pointer">
+            Whatever landlord yourself at by pleasure of children be?
+          </summary>
+          <p class="pt-2 sm:pt-3 text-[14px] sm:text-[16px] font-normal">
+            Relation so in confined smallest children unpacked delicate. Why
+            sir end believe uncivil respect. Always get adieus nature day
+            course for common. My little garret repair to desire he esteem.
+          </p>
+        </details>
+      </section>
+    </section>
+    <!-- FAQ Section -->
+  </main>
+  <!-- main Section end  -->
+
+  <!-- Footer -->
+  <footer class="bg-[#313131] w-full flex flex-col items-center py-10">
+    <!-- Top CTA -->
+    <section class="w-[90%] sm:w-[70%] lg:w-[60%] py-10 flex flex-col items-center text-center">
+      <h1 class="text-white text-[35px] sm:text-[50px] md:text-[65px] font-normal leading-tight">
+        People who are ready took these courses!
+      </h1>
+      <button
+        class="mt-6 text-[#25a4ad] border border-white hover:bg-[#25a4ad] hover:text-white transition-all duration-300 ease-in-out text-[16px] sm:text-[18px] px-10 py-3 rounded-md">
+        Schedule demo
+      </button>
+    </section>
+
+    <!-- Footer Links -->
+    <section class="w-[90%] flex flex-wrap justify-between gap-8 py-10">
+      <div class="w-full sm:w-[45%] md:w-[22%]">
+        <div class="flex flex-col gap-3">
+          <h2 class="text-2xl sm:text-3xl text-white font-semibold">Payme</h2>
+          <p class="text-[12px] md:text-[18px] text-white sm:w-[70%]">
+            Crechterwoord K12 182 DK Alknjkcb, All Rights Reserved
+          </p>
+        </div>
+      </div>
+      <div class="w-full sm:w-[45%] md:w-[22%]">
+        <div class="flex flex-col gap-3">
+          <h2 class="text-xl text-white font-semibold">Links</h2>
+          <p class="text-[12px] md:text-[18px] text-white">Overons</p>
+          <p class="text-[12px] md:text-[18px] text-white">Social Media</p>
+          <p class="text-[12px] md:text-[18px] text-white">Counters</p>
+          <p class="text-[12px] md:text-[18px] text-white">Contact</p>
+        </div>
+      </div>
+      <div class="w-full sm:w-[45%] md:w-[22%]">
+        <div class="flex flex-col gap-3">
+          <h2 class="text-xl text-white font-semibold">Company</h2>
+          <p class="text-[12px] md:text-[18px] text-white">
+            Terms & Conditions
+          </p>
+          <p class="text-[12px] md:text-[18px] text-white">
+            Privacy Policy
+          </p>
+          <p class="text-[12px] md:text-[18px] text-white">
+            Contact
+          </p>
+        </div>
+      </div>
+      <div class="w-full sm:w-[45%] md:w-[22%]">
+        <div class="flex flex-col gap-3">
+          <h2 class="text-xl text-white font-semibold">Get in touch</h2>
+          <p class="text-[12px] text-white">
+            Crechterwoord K12 182 DK Alknjkcb
+          </p>
+          <p class="text-[12px] md:text-[18px] text-white">
+            085-132567
+          </p>
+          <p class="text-[12px] md:text-[18px] text-white">
+            info@payme.net
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bottom Copyright -->
+    <section class="py-5">
+      <p class="text-white text-[12px] md:text-[18px] text-center">
+        © 2023 Payme. All rights reserved.
+      </p>
+    </section>
+  </footer>
+  <!-- Footer -->
+</body>
+
 </html>
